@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jsi dospělý?</title>
+</head>
+<body>
+    <p id="vek"></p>
+
+    <script>
+        let zaklad = Number(prompt("Kolik ti je? "));
+        let vysledek;
+
+        if(zaklad >= 18) {
+            vysledek = "dospělý";
+        } 
+        else {
+            vysledek = "mimino";
+        }
+
+        document.getElementById("vek").innerHTML = "Jsi " + vysledek;
+    </script>
+</body>
+</html>
