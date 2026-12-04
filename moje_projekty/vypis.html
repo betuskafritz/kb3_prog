@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vypis soucet</title>
+</head>
+<body>
+    <p id="suma"></p>
+    <script>
+        
+        let limit = Number(prompt("Zadej vrchni limit součtu: "));
+        let soucet = 0;
+
+        for (let i = 1; i <= limit; i++ ) {
+            soucet = soucet + i;
+        }
+
+        document.getElementById("suma").innerHTML = "Součet 1 až " + limit + " je " + soucet;
+
+    </script>
+
+
+</body>
+</html>
